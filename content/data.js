@@ -1,10 +1,10 @@
 window.SITE_DATA={
   "marca": {
     "nombre": "Webs Studio",
-    "logo": "imagenes/logo.png",
-    "logoClaro": "imagenes/logo.png",
-    "video": "imagenes/628674.jpg",
-    "videoClaro": "imagenes/628675.jpg",
+    "logo": "imagenes/Logo/logo.png",
+    "logoClaro": "imagenes/Logo/logo.png",
+    "video": "imagenes/fondos/fondo_oscuro.jpg",
+    "videoClaro": "imagenes/fondos/fondo_claro.jpg",
     "lema": "Diseño web · Piura, Perú"
   },
   "menu": [
@@ -51,42 +51,143 @@ window.SITE_DATA={
   "planes": [
     {
       "nombre": "Plan Básico",
-      "icono": "imagenes/plan-plata.webp",
       "acento": "#c9d1dc",
-      "precio": "S/75",
+      "precio": "S/100",
       "desc": "Página web\nPresencia en Internet\n5 secciones\nDiseño minimalista y formal",
-      "img": "imagenes/590800.jpg",
       "grad": "linear-gradient(135deg,#222,#000)"
     },
     {
       "nombre": "Plan Medio ",
-      "icono": "imagenes/plan-oro.webp",
       "acento": "#f2c14e",
-      "precio": "S/90",
+      "precio": "S/180",
       "desc": "Página web\nPresencia en Internet\n5 secciones\nDiseño persuasivo",
-      "img": "imagenes/611928.jpg",
       "grad": "linear-gradient(135deg,#00ff88,#0055ff)"
     },
     {
       "nombre": "Plan Pro",
-      "icono": "imagenes/plan-platino.webp",
       "acento": "#b48cff",
-      "precio": "S/160",
+      "precio": "S/250",
       "desc": "Página web\nPresencia en Internet 5 a más secciones\nDiseño llamativo e innovador\nMicroanimaciones",
-      "img": "imagenes/590779.jpg",
       "grad": "linear-gradient(135deg,#ff7a00,#000)"
     },
     {
       "nombre": "Plan Premium ",
-      "icono": "imagenes/plan-diamante.webp",
       "acento": "#7cc8ff",
-      "precio": "S/200",
+      "precio": "S/500",
       "desc": "Página web\nPresencia en Internet\n7 secciones \nDiseño creativo\nAnimaciones de alto nivel",
-      "img": "imagenes/590849.jpg",
       "grad": "linear-gradient(135deg,#ff0055,#000)"
     }
   ],
-  "modelos": [],
+  "modelos": [
+    {
+      "titulo": "Web 3D",
+      "precio": "S/500",
+      "keys": "Premium 3D Animaciones ",
+      "acento": "#00ffff",
+      "img": "imagenes/modelos/653924.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Tienda online",
+      "precio": "S/250",
+      "keys": "Pro Tienda Shoop",
+      "acento": "#ffffff",
+      "img": "imagenes/modelos/653930.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Food restaurant",
+      "precio": "S/250",
+      "keys": "Restaurant Pro",
+      "acento": "#ffff00",
+      "img": "imagenes/modelos/653986.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Agencia ",
+      "precio": "S/250",
+      "keys": "Agencia Pro",
+      "acento": "#00ff00",
+      "img": "imagenes/modelos/653906.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Promoción Tienda ",
+      "precio": "S/250",
+      "keys": "Pro Tienda ",
+      "acento": "#ffd900",
+      "img": "imagenes/modelos/653920.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Tienda con animación ",
+      "precio": "S/500",
+      "keys": "Premium Animado",
+      "acento": "#0000ff",
+      "img": "imagenes/modelos/675297.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Block personalizado ",
+      "precio": "S/100",
+      "keys": "Block Básico Simple",
+      "acento": "#ff00ff",
+      "img": "imagenes/modelos/675162.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Cafetería Negocio",
+      "precio": "S/250",
+      "keys": "Café Negocio ",
+      "acento": "#9c7625",
+      "img": "imagenes/modelos/675266.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Dulcería y pastelería ",
+      "precio": "S/250",
+      "keys": "Dulces Pastelería Medio",
+      "acento": "#ff4040",
+      "img": "imagenes/modelos/675264.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Diseñador Gráfico promoción ",
+      "precio": "S/100",
+      "keys": "Básico Promocionar servicio ",
+      "acento": "#4a59ff",
+      "img": "imagenes/modelos/675492.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Portafolio",
+      "precio": "S/200",
+      "keys": "Portafolio Medio",
+      "acento": "#0000ff",
+      "img": "imagenes/modelos/675476.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    },
+    {
+      "titulo": "Portafolio animación ",
+      "precio": "S/250",
+      "keys": "Pro animación 3D",
+      "acento": "#ff0000",
+      "img": "imagenes/modelos/675483.jpg",
+      "video": "",
+      "grad": "linear-gradient(135deg,#222,#000)"
+    }
+  ],
   "portafolio": [],
   "preguntas": [
     {
