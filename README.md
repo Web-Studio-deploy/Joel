@@ -2,7 +2,13 @@
 - index.html  → sitio público
 - admin.html  → editor (publica en GitHub desde el navegador)
 - content/data.js → todo el contenido del sitio
-- imagenes/   → logo-oscuro.jpg (modo oscuro, fondo negro) y logo-claro.jpg (modo claro, fondo blanco), fondos 628674.jpg (oscuro) y 628675.jpg (claro), imágenes de planes, modelos y portafolio
+- imagenes/   → cada subcarpeta guarda un tipo de imagen por separado:
+  - Logo/       logo.png, logo-oscuro.jpg (modo oscuro) y logo-claro.jpg (modo claro)
+  - fondos/     fondo_oscuro.jpg y fondo_claro.jpg
+  - planes/     iconos e imágenes de los planes
+  - modelos/    imágenes de los modelos
+  - portafolio/ imágenes de los trabajos
+  - skills/     logos de las skills
 - videos/    → logo.mp4 (animación de carga, modo oscuro) y logo-claro.mp4 (modo claro), con sus posters
 
 Colores de toda la página: admin → "Colores de toda la página".
