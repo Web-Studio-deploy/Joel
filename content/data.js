@@ -1,10 +1,10 @@
 window.SITE_DATA={
   "marca": {
-    "nombre": "Webs Studio",
-    "logo": "imagenes/Logo/logo.png",
-    "logoClaro": "imagenes/Logo/logo.png",
-    "video": "imagenes/fondos/fondo_oscuro.jpg",
-    "videoClaro": "imagenes/fondos/fondo_claro.jpg",
+    "nombre": "Joel Studio",
+    "logo": "imagenes/Logo/logo-anim-oscuro.webp",
+    "logoClaro": "imagenes/Logo/logo-anim-claro.webp",
+    "video": "imagenes/fondos/684560.jpg",
+    "videoClaro": "imagenes/fondos/684561.jpg",
     "lema": "Diseño web · Piura, Perú"
   },
   "menu": [
@@ -37,8 +37,10 @@ window.SITE_DATA={
     "texto": "Pide tu sitio ya!"
   },
   "hero": {
-    "titulo": "EL FUTURO DE TU NEGOCIO",
-    "texto": "Pide tu sitio web para tu negocio y llega a más personas con la tecnología de WebStudio. ",
+    "titulo": "Creamos páginas web personalizadas y con acabados premium",
+    "texto": "Convertimos tus ideas a",
+    "palabras": ["Estilos","Estructura","Navegación","Seguridad","Desplegar","Desarrollo","Sitios web","Diseño"],
+    "boton": "Cotizar",
     "placeholder": "Buscar..."
   },
   "secciones": {
@@ -52,6 +54,8 @@ window.SITE_DATA={
     {
       "nombre": "Plan Básico",
       "acento": "#c9d1dc",
+      "luz1": "#12a150",
+      "luz2": "#3ddc84",
       "precio": "S/100",
       "desc": "Página web\nPresencia en Internet\n5 secciones\nDiseño minimalista y formal",
       "grad": "linear-gradient(135deg,#222,#000)"
@@ -59,6 +63,8 @@ window.SITE_DATA={
     {
       "nombre": "Plan Medio ",
       "acento": "#f2c14e",
+      "luz1": "#12a150",
+      "luz2": "#3ddc84",
       "precio": "S/180",
       "desc": "Página web\nPresencia en Internet\n5 secciones\nDiseño persuasivo",
       "grad": "linear-gradient(135deg,#00ff88,#0055ff)"
@@ -66,6 +72,8 @@ window.SITE_DATA={
     {
       "nombre": "Plan Pro",
       "acento": "#b48cff",
+      "luz1": "#12a150",
+      "luz2": "#3ddc84",
       "precio": "S/250",
       "desc": "Página web\nPresencia en Internet 5 a más secciones\nDiseño llamativo e innovador\nMicroanimaciones",
       "grad": "linear-gradient(135deg,#ff7a00,#000)"
@@ -73,6 +81,8 @@ window.SITE_DATA={
     {
       "nombre": "Plan Premium ",
       "acento": "#7cc8ff",
+      "luz1": "#12a150",
+      "luz2": "#3ddc84",
       "precio": "S/500",
       "desc": "Página web\nPresencia en Internet\n7 secciones \nDiseño creativo\nAnimaciones de alto nivel",
       "grad": "linear-gradient(135deg,#ff0055,#000)"
@@ -222,9 +232,9 @@ window.SITE_DATA={
     "©2026 todos los derechos reservados"
   ],
   "estilo": {
-    "tema": "personalizado",
-    "temaAcento": "#5cff5c",
-    "temaAcento2": "#00ff00",
+    "tema": "blanco-negro",
+    "temaAcento": "#00ff00",
+    "temaAcento2": "#64b019",
     "temaFondo": "#050605",
     "giroVelocidad": "1.5",
     "visual": "clasico",
